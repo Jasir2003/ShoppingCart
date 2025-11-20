@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet"
+                href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="../css/project.css">
+
+    <title>Frontend Project</title>
+</head>
+<body>
+
+    <header>
+        <h1>Shopping Cart</h1>
+        <img src="../images/1bike.png" class="bike bike-left" alt="Delivery Bike">
+        <img src="../images/2bike.png" class="bike bike-right" alt="Delivery Bike">
+    </header>
+
+    <nav class="navbar navbar-expand-md navbar-dark">
+        <a class="navbar-brand" href="#">MyShop</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#myNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link" role="button" onclick="displayItems(1)" href="#">Home Appliances</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+                        Dresses
+                    </a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" role="button" onclick="displayItems(2)" href="#">Menswear</a>
+                        <a class="dropdown-item" role="button" onclick="displayItems(3)" href="#">Womenswear</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" role="button" onclick="displayItems(4)" href="#">Foods</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" role="button" onclick="displayItems(5)" href="#">Books</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <div id="cartContainer">
+        </div>
+
+    <div id="outer">
+        <section>
+            <div id="mainCarousel" class="carousel slide" data-ride="carousel">
+                <div class="myRow">
+                    
+                    <div class="carousel-item active">
+                        <div class="d-flex">
+                            <img src="../images/homeappliances1.jpg" alt="Home 1">
+                            <img src="../images/homeappliances2.jpg" alt="Home 2">
+                            <img src="../images/homeappliances3.jpg" alt="Home 3">
+                            <img src="../images/homeappliances5.avif" alt="Home 4">
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="d-flex">
+                            <img src="../images/menswear1.jpg" alt="Menswear 1">
+                            <img src="../images/menswear2.avif" alt="Menswear 2">
+                            <img src="../images/menswear3.jpg" alt="Menswear 3">
+                            <img src="../images/menswear5.jpg" alt="Menswear 4">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex">
+                            <img src="../images/womenswear6.jpg" alt="Womenswear 1">
+                            <img src="../images/womenswear2.jpg" alt="Womenswear 2">
+                            <img src="../images/womenswear3.jpg" alt="Womenswear 3">
+                            <img src="../images/womenswear4.avif" alt="Womenswear 4">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex">
+                            <img src="../images/food1.jpg" alt="Food 1">
+                            <img src="../images/food2.jpg" alt="Food 2">
+                            <img src="../images/food3.jpg" alt="Food 3">
+                            <img src="../images/food4.jpg" alt="Food 4">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex">
+                            <img src="../images/book1.jpg" alt="Book 1">
+                            <img src="../images/book2.jpg" alt="Book 2">
+                            <img src="../images/book3.jpg" alt="Book 3">
+                            <img src="../images/book4.jpg" alt="Book 4">
+                        </div>
+                    </div>
+                </div>
+
+                <a class="carousel-control-prev" href="#mainCarousel" role="button" data-slide="prev" style="left:-60px;">
+                    <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#mainCarousel" role="button" data-slide="next" style="right:-60px;">
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-right">
+            <i class="bi bi-envelope-fill"></i>
+            <a href="mailto:mohamedzasir123@gmail.com">mohamedzasir123@gmail.com</a>
+        </div>
+    </footer>
+
+    <script src="../javascript/project.js"></script>
+</body>
+</html>

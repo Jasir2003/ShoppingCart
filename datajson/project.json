@@ -1,0 +1,266 @@
+[
+    {
+    "filter_id":1,
+    "products":[{
+        "product_id":10,
+        "product_name":"iron-box",
+        "imgsrc":"../images/homeappliances1.jpg",
+        "price":2000
+    },
+    {
+        "product_id":12,
+        "product_name":"Kitchen set",
+        "imgsrc":"../images/homeappliances2.jpg",
+        "price":12000
+        },
+        {
+        "product_id":13,
+        "product_name":"sofa",
+        "imgsrc":"../images/homeappliances3.jpg",
+        "price":8000
+        },
+        {
+         
+        "product_id":14,
+        "product_name":"Refrigerator",
+        "imgsrc":"../images/homeappliances4.jpg",
+        "price":8000
+
+
+        },
+        {
+       "product_id":15,
+        "product_name":"Washing machine",
+        "imgsrc":"../images/homeappliances5.avif",
+        "price":16000
+
+
+        },
+        {
+
+         "product_id":16,
+        "product_name":"Fan",
+        "imgsrc":"../images/homeappliances6.avif",
+        "price":3000
+
+        }
+
+    ]
+},
+{
+
+    "filter_id":2,
+    "products":[{
+            "product_id":17,
+             "product_name":"Shirt",
+             "imgsrc":"../images/menswear1.jpg",
+            "price":1500 
+            },
+            {
+           "product_id":18,
+           "product_name":"Shoes",
+           "imgsrc":"../images/menswear2.avif",
+           "price":2500
+
+            },
+            {
+           "product_id":19,
+           "product_name":"Watch",
+           "imgsrc":"../images/menswear3.jpg",
+           "price":6000
+
+
+            },
+
+           {
+
+
+            "product_id":20,
+            "product_name":"JeansPant",
+            "imgsrc":"../images/menswear4.jpg",
+            "price":2000
+           },
+           {
+           "product_id":21,
+            "product_name":"CottonPant",
+            "imgsrc":"../images/menswear5.jpg",
+            "price":1800
+           },
+           {
+           "product_id":22,
+           "product_name":"Wallet",
+           "imgsrc":"../images/men6.avif",
+           "price":1000
+           }
+
+
+    ]
+},
+{
+
+     "filter_id":3,
+    "products":[{
+       "product_id":23,
+       "product_name":"Shoes",
+       "imgsrc":"../images/womenswear1.jpg",
+       "price":3000
+
+        } ,
+        {
+        "product_id":24,
+       "product_name":"Skirt",
+       "imgsrc":"../images/womenswear2.jpg",
+       "price":1000
+
+
+        },
+        {
+       "product_id":25,
+       "product_name":"Watch",
+       "imgsrc":"../images/womenswear3.jpg",
+       "price":6000
+     },
+     {
+      "product_id":26,
+       "product_name":"TopGown",
+       "imgsrc":"../images/womenswear4.avif",
+       "price":1600
+
+
+     },
+     {
+     "product_id":27,
+     "product_name":"Handbag",
+    "imgsrc":"../images/womenswear5.avif",
+    "price":3000
+
+     },
+     {
+     "product_id":28,
+     "product_name":"Gown",
+    "imgsrc":"../images/womenswear6.jpg",
+    "price":3000
+
+     }
+
+
+    ]
+
+
+},
+{
+  "filter_id":4,
+  "products":[{
+            "product_id":29,
+            "product_name":"Briyani",
+            "imgsrc":"../images/food1.jpg",
+            "price":300
+
+           },
+
+           {
+          "product_id":30,
+          "product_name":"Cake",
+          "imgsrc":"../images/food2.jpg",
+          "price":100
+
+
+           },
+           {
+          "product_id":31,
+           "product_name":"Pasta",
+           "imgsrc":"../images/food3.jpg",
+            "price":250
+
+           },
+           {
+           "product_id":32,
+            "product_name":"Chowmin",
+            "imgsrc":"../images/food4.jpg",
+            "price":400
+
+
+           },
+           {
+            "product_id":33,
+            "product_name":"Dosa",
+            "imgsrc":"../images/food5.jpg",
+            "price":150
+           
+
+           },
+           {
+
+           "product_id":34,
+            "product_name":"Burger",
+            "imgsrc":"../images/food6.jpg",
+            "price":200
+
+           }
+
+          
+
+
+
+   ]
+
+
+},
+{ 
+    "filter_id":5,
+    "products":[
+        {
+            "product_id":35,
+            "product_name":"Take the risk",
+            "imgsrc":"../images/book1.jpg",
+            "price":1500
+        },
+        {
+            "product_id":36,
+            "product_name":"Passion",
+            "imgsrc":"../images/book2.jpg",
+            "price":3000
+        },
+        {
+           "product_id":37,
+            "product_name":"Your soul",
+            "imgsrc":"../images/book3.jpg",
+            "price":1800
+
+        },
+        {
+            "product_id":38,
+            "product_name":"Graphic design",
+            "imgsrc":"../images/book4.jpg",
+            "price":2500
+        },
+        {
+           "product_id":39,
+            "product_name":"Columbia",
+            "imgsrc":"../images/book5.jpg",
+            "price":2300
+
+
+        },
+        {
+            "product_id":40,
+            "product_name":"Company of one",
+            "imgsrc":"../images/book6.avif",
+            "price":1100
+        }
+
+           
+    ]
+
+
+
+
+
+
+
+
+}
+
+
+
+]
